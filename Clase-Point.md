@@ -6,4 +6,4 @@ La clase `Point` maneja coordenadas de dos dimensiones, ofreciendo diversas func
 * Poder modificar las coordenadas
 
 **Mejora en ejecución (29/09/2017):**
-* Limitar los límites posibles: 0..100, -10..+10 ...
+* Para la clase `Point` se desea restringir los límites posibles para la coordenada `x = [ 0..100 ]` y para la coordenada `y = -10..+10` 
