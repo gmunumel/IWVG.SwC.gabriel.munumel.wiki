@@ -6,4 +6,4 @@ La clase `User` almacena un identificador, el nombre y apellido, controlando el 
 * Permitir nombres compuestos, separados por blancos y controlar las mayúsculas y minúsculas
 
 **Mejora en ejecución (29/09/2017):**
-* Presentar el nombre en mayúsculas 
+* Presentar el nombre en mayúsculas. Usar `String.toUpperCase()`.
