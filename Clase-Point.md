@@ -1,0 +1,9 @@
+La clase `Point` maneja coordenadas de dos dimensiones, ofreciendo diversas funcionalidades.
+
+**Mejoras Planificadas:**
+* Aumentar a una tercera coordenada
+* Limitar los límites posibles: 0..100, -10..+10 ...
+* Poder modificar las coordenadas
+
+**Mejora en ejecución (29/09/2017):**
+* Limitar los límites posibles: 0..100, -10..+10 ...
