@@ -29,7 +29,9 @@ En la actualidad, el proyecto consta de cuatro clases:
 * Incluir métodos para comparar fracciones: `mayor`, `menor`
 * Incluir métodos para `sumar`, `restar`, `multiplicar` o `dividir` fracciones
 
+---
 **Arquitecto**: Gabriel Muñumel
+
 **Desarrolladores**: 
 * Diana Armijo
 * Covadonga Díez
