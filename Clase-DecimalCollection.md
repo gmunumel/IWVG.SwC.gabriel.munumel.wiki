@@ -4,4 +4,4 @@ La clase `DecimalCollection` maneja una colección de valores decimales de tipo 
 * Incluir métodos como `menor`, `multiplicar`, `tamaño`, `media`...
 
 **Mejora en ejecución (29/09/2017):**
-* Incluir métodos como `menor`.
+* Incluir métodos como `menor`. Tomar como referencia método `higher()`. 
