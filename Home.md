@@ -28,3 +28,9 @@ En la actualidad, el proyecto consta de cuatro clases:
 * Incluir el método `isEquivalente`. Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios
 * Incluir métodos para comparar fracciones: `mayor`, `menor`
 * Incluir métodos para `sumar`, `restar`, `multiplicar` o `dividir` fracciones
+
+**Arquitecto**: Gabriel Muñumel
+**Desarrolladores**: 
+* Diana Armijo
+* Covadonga Díez
+* Xavi Sánchez Mir
